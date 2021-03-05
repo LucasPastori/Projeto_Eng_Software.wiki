@@ -2,4 +2,4 @@
 
 # [Equipe](https://github.com/LucasPastori/Projeto_Eng_Software/wiki/Equipe)
 
-# [Modelo de negócio] ()
+# [Modelo de negócio](https://github.com/LucasPastori/Projeto_Eng_Software/wiki/Modelo-de-neg%C3%B3cio)
