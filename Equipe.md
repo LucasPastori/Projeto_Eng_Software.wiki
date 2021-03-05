@@ -1,5 +1,5 @@
-# lucas Toledo Pastori
+## lucas Toledo Pastori
 
-# Thiago Coronado
+## Thiago Coronado
 
-# Mariana Aguirre
+## Mariana Aguirre
