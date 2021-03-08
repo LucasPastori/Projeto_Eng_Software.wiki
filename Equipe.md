@@ -1,5 +1,5 @@
 ## lucas Toledo Pastori
 
-## Thiago Coronado
+## [Thiago Coronado](https://github.com/LucasPastori/Projeto_Eng_Software/wiki/Thiago-Borges-Coronado)
 
 ## Mariana Aguirre
