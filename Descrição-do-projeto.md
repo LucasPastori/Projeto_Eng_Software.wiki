@@ -1,5 +1,5 @@
 <h1>Objetivo do Projeto</h1>
-<p>O projeto consiste em criar uma empresa fictícia em montar todo um modelo de negócio o mais completo possível, para que até o final do curso possamos digitalizar nosso modelo de negócio, implementando um software ou website que facilite o dia a dia da empresa.</p>
+<p>O projeto consiste em criar uma empresa fictícia e montar todo um modelo de negócio o mais completo possível, para que até o final do curso possamos digitalizar nosso modelo de negócio, implementando um software ou website que facilite o dia a dia da empresa.</p>
 
 <h2>Primeira Etapa</h2> 
 <p><ul>
