@@ -29,5 +29,4 @@ Na faculdade fui membro e ritmista da bateria, e atualmente, sou presidente da o
 <li><a href="https://www.linkedin.com/in/lucas-pastori/" target="_blank">LinkedIn</a></li>
 <li><a href="https://www.instagram.com/lucas_pastori/" target="_blank">Instagram</a></li>
 <li><a href="lpastori45@gmail.com">Email</a></li>
-<li><a href="tel:+5511998841998">Telefone</a></li>
 </ul></p>
