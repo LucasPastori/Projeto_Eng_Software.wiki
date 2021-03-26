@@ -9,3 +9,7 @@
 * <a href = "https://github.com/LucasPastori/Projeto_Eng_Software/wiki/Diagrama-de-casos-de-uso">Diagrama de Casos de Uso</a>
 
 ## Especifícações
+* <a href = "https://github.com/LucasPastori/Projeto_Eng_Software/wiki/Especif%C3%ADca%C3%A7%C3%A3o-%7C-UC002-Solicitar-Conserto">Especifícação | UC002 Solicitar Conserto</a>
+* <a href = "">Especifícação | UC005 Visualizar Pedidos</a>
+* <a href = "">Especifícação | UC006 Encaminhar Orçamento</a>
+
