@@ -16,6 +16,6 @@
 
 | Ações do Ator       | Ações do Sistema    |
 | ------------------- | ------------------- |
-| 1 - Cliente vai na aba DISPOSITIVOS; 2 - Cliente seleciona o dispositivo desejado;|    |
+| 1 - Cliente vai na aba DISPOSITIVOS;<br> 2 - Cliente seleciona o dispositivo desejado;|    |
 
 
