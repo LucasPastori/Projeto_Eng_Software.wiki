@@ -21,4 +21,15 @@
 | 5 - Cliente descreve o problema e, caso desejar, informa o prazo;<br> | 6 - Sistema libera o botão para confirmar a solicitação. |
 | 7 - Cliente confirma a solicitação; |  8 - Sistema gera o pedido e encaminha para a equipe de manutenção. |
 
+## Fluxo alternativo
 
+| Ações do Ator       | Ações do Sistema  |
+| ------------------- | ----------------- |
+| 9 - Cliente clica na opção de alterar foto do dispositivo. | 10 - Sistema coleta permite o UPLOAD de imagens;<br>
+                                                               11 - Sistema atualiza a imagem. |
+
+## Fluxo alternativo
+
+| Ações do Ator       | Ações do Sistema  |
+| ------------------- | ----------------- |
+| 12 - Cliente não confirma a solicitação e sai da tela. | 13 - Sistema apaga as informações do pedido. |
