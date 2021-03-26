@@ -16,6 +16,9 @@
 
 | Ações do Ator       | Ações do Sistema    |
 | ------------------- | ------------------- |
-| 1 - Cliente vai na aba DISPOSITIVOS;<br> 2 - Cliente seleciona o dispositivo desejado;|    |
+| 1 - Cliente vai na aba DISPOSITIVOS. | 2 - Sistema leva o cliente para a aba dos seus dispositivos cadastrados. |
+| 3 - Cliente seleciona o dispositivo desejado e clica em solicitar orçamento; | 4 - Sistema leva o cliente para outra tela, na qual o cliente pode descrever o problema e o prazo desejado. |
+| 5 - Cliente descreve o problema e, caso desejar, informa o prazo;<br> | 6 - Sistema libera o botão para confirmar a solicitação. |
+| 7 - Cliente confirma a solicitação; |  8 - Sistema gera o pedido e encaminha para a equipe de manutenção. |
 
 
