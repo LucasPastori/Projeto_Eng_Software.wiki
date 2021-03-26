@@ -2,7 +2,7 @@
 
 |                     |  Solicitar Conserto |
 | ------------------- | ------------------- |
-|  Identificador      |     UC005           |
+|  Identificador      |     UC002           |
 |  Atores             |  Cliente            |
 |  Sumário            | Possibilita que o cliente solicite o concerto do seu dispositivo já cadastrado|
 |  Complexidade       |    Média            |
