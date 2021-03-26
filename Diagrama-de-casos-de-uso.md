@@ -1,1 +1,1 @@
-<img href = "https://github.com/LucasPastori/Projeto_Eng_Software/blob/main/wiki_images/Diagrama%20de%20casos%20de%20uso%202.0.jpg"></img>
+<img ref = "https://github.com/LucasPastori/Projeto_Eng_Software/blob/main/wiki_images/Diagrama%20de%20casos%20de%20uso%202.0.jpg"></img>
