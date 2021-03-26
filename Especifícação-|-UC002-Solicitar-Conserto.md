@@ -25,8 +25,8 @@
 
 | Ações do Ator       | Ações do Sistema  |
 | ------------------- | ----------------- |
-| 9 - Cliente clica na opção de alterar foto do dispositivo. | 10 - Sistema coleta permite o UPLOAD de imagens;<br>
-                                                               11 - Sistema atualiza a imagem. |
+| 9 - Cliente clica na opção de alterar foto do dispositivo. | 10 - Sistema coleta permite o UPLOAD de imagens;<br> 11 - Sistema atualiza a imagem. |
+                                                               
 
 ## Fluxo alternativo
 
