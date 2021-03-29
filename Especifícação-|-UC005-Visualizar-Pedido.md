@@ -17,5 +17,5 @@
 
 | Ações do Ator       | Ações do Sistema    |
 | ------------------- | ------------------- |
-|1.Ator acessa a aba Geral dos pedidos na qual pode ver todos os pedidos em aberto e aguardando orçamento. | 2.Sistema mostra na tela todos os pedidos em aberto e aguardando orçamento.
-|3.Entra na aba Problema para analisar o orçamento.| 4.Mostra o problema e prazo de entrega <br> 5.Permite que o funcionário adicione o orçamento e o envie ao cliente.6. Notifica o cliente sobre o valor do orçamento e permite que este aceite ou recuse. |  
+|1-Ator acessa a aba Geral dos pedidos na qual pode ver todos os pedidos em aberto e aguardando orçamento. | 2-Sistema mostra na tela todos os pedidos em aberto e aguardando orçamento.
+|3-Entra na aba Problema para analisar o orçamento.| 4-Mostra o problema e prazo de entrega;<br> 5-Permite que o funcionário adicione o orçamento e o envie ao cliente;<br> 6-Notifica o cliente sobre o valor do orçamento e permite que este aceite ou recuse. |  
