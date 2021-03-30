@@ -8,7 +8,7 @@
 |  Complexidade       | Baixa               |
 |  Regras de Negócio  | Não se aplica       |
 |  Pré-condições      | Funcionário logado em sua conta;<br>Solicitação de conserto efetuada pelo cliente|
-|  Pós-condições      | Funcionário poderá encaminhar o orçamento|
+|  Pós-condições      | Orçamento encaminhado para o cliente análizar|
 |  Pontos de Inclusão | Não se aplica       |
 |  Pontos de Extensão | Não se aplica       |
 
