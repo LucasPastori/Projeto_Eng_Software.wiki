@@ -1,0 +1,37 @@
+## Caso de Uso - Confirmar Pedido
+
+|                     |  Confirmar Pedido |
+| ------------------- | ------------------- |
+|  Identificador      | UC003               |
+|  Atores             | Principal:Cliente<br> Secundário:Funcionário             |
+|  Sumário            | Tendo recebido o orçamento, possibilita que o cliente aceite ou recuse-o. Caso aceite permite que o cliente escolha a data para retirada do dispositivo que será consertado  |
+|  Complexidade       | Média               |
+|  Regras de Negócio  | Não se aplica       |
+|  Pré-condições      | Cliente esta logado,já solicitou o orçamento e o funcionário enviou o orçamento|
+|  Pós-condições      | Funcionário poderá informar o recebimento do dispositivo e iniciar o conserto|
+|  Pontos de Inclusão | Não se aplica       |
+|  Pontos de Extensão | Não se aplica       |
+
+## Fluxo principal
+
+| Ações do Ator       | Ações do Sistema    |
+| ------------------- | ------------------- |
+| 1-Cliente acessa a aba Pedidos. | 2-Sistema mostra informações do orçamento solicitado e o valor cotado pelo funcionário;<br> 3- Sistema habilita o botão para Solicitar o conserto caso o cliente concorde com o orçamento proposto.|
+| 4-Cliente clica em Solicitar Conserto.| 5-Leva a página para selecionar melhor dia e horário para que o dispositivo seja entregue a equipe de transporte.|
+| 6-Cliente seleciona um dia da semana e um horário.| 7-Sistema habilita o botão para confirmar a seleção de data e horário.|
+| 8-Clinte confirma a seleção.| 9-Mostra uma página com o dia e horário selecionados, um botão para confirmar a coleta do dispositivo e uma para informar caso a coleta não tenha ocorrido.|
+| 10-Cliente confirma que a coleta ocorreu.| 11-Sistema informa o funcionário que o pedido esta em transporte e habilita para que ele informe que o dispositivo chegou.|
+| 12-Funcionário entra no pedido do cliente na aba Pedidos<Geral e clica em confirmar recebimento.| 13- Sistema envia o pedido para a aba de pedidos em andamento;<br> 14-Sistema informa o status do pedido para o cliente.|   
+
+## Fluxo alternativo 1
+
+| Ações do Ator       | Ações do Sistema    |
+| ------------------- | ------------------- |
+| 15-Cliente não aceita o orçamento dentro de um período de 7 dias.| 16- Sistema cancela e deleta o dispositivo da aba Pedidos na tela do cliente.<br> 17- Sistema deleta a solicitação dos pedidos na tela do funcionário.|
+
+## Fluxo alternativo 2
+
+| Ações do Ator       | Ações do Sistema    |
+| ------------------- | ------------------- |
+| 18-Cliente informa na aba pedidos que o pedido não foi retirado na data marcada.| 19- Sistema retorna para a página de seleção de datas|
+| 20-Cliente informa novo dia e horário e confirma a seleção.| 21- Sistema mostra página informando dia e horário da nova retirada e retorna ao Fluxo Principal no item 10|
