@@ -2,7 +2,7 @@
 
 |                     |  Solicitar Conserto |
 | ------------------- | ------------------- |
-|  Identificador      | UC005               |
+|  Identificador      | UC006               |
 |  Atores             | Funcionário         |
 |  Sumário            | Possibilita que o funcionário visualize a lista de pedidos disponíveis para maiores detalhamentos |
 |  Complexidade       | Baixa               |
