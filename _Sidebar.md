@@ -8,9 +8,13 @@
 * <a href = "https://github.com/LucasPastori/Projeto_Eng_Software/wiki/Diagrama-de-Atividades">Diagrama de Atividades</a>
 * <a href = "https://github.com/LucasPastori/Projeto_Eng_Software/wiki/Diagrama-de-casos-de-uso">Diagrama de Casos de Uso</a>
 
-## Especifícações
-* <a href = "https://github.com/LucasPastori/Projeto_Eng_Software/wiki/Especif%C3%ADca%C3%A7%C3%A3o-%7C-UC002-Solicitar-Conserto">Especifícação | UC002 Solicitar Conserto</a>
-* <a href = "https://github.com/LucasPastori/Projeto_Eng_Software/wiki/Especif%C3%ADca%C3%A7%C3%A3o-%7C-UC003-Confirmar-Pedido">Especifícação | UC003 Confirmar Pedido</a>
-* <a href = "https://github.com/LucasPastori/Projeto_Eng_Software/wiki/Especif%C3%ADca%C3%A7%C3%A3o-%7C-UC006-Visualizar-Pedido-e-Encaminhar-Or%C3%A7amento">Especifícação | UC006 Visualizar Pedidos e Encaminhar Orçamento</a>
+## Especificações
+* <a href = "https://github.com/LucasPastori/Projeto_Eng_Software/wiki/Especif%C3%ADca%C3%A7%C3%A3o-%7C-UC002-Solicitar-Conserto">Especificação | UC002 Solicitar Conserto</a>
+* <a href = "https://github.com/LucasPastori/Projeto_Eng_Software/wiki/Especif%C3%ADca%C3%A7%C3%A3o-%7C-UC003-Confirmar-Pedido">Especificação | UC003 Confirmar Pedido</a>
+* <a href = "https://github.com/LucasPastori/Projeto_Eng_Software/wiki/Especif%C3%ADca%C3%A7%C3%A3o-%7C-UC006-Visualizar-Pedido-e-Encaminhar-Or%C3%A7amento">Especificação | UC006 Visualizar Pedidos e Encaminhar Orçamento</a>
 
+## Diagramas de Classes
+* <a href ="">UC002</a>
+* <a href ="">UC003</a>
+* <a href ="">UC006</a>
 
