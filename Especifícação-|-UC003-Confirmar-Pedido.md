@@ -16,12 +16,12 @@
 
 | Ações do Ator       | Ações do Sistema    |
 | ------------------- | ------------------- |
-| 1-Cliente acessa a aba Pedidos. | 2-Sistema mostra informações do orçamento solicitado e o valor cotado pelo funcionário;<br> 3- Sistema habilita o botão para Solicitar o conserto caso o cliente concorde com o orçamento proposto.|
-| 4-Cliente clica em Solicitar Conserto.| 5-Leva a página para selecionar melhor dia e horário para que o dispositivo seja entregue a equipe de transporte.|
-| 6-Cliente seleciona um dia da semana e um horário.| 7-Sistema habilita o botão para confirmar a seleção de data e horário.|
-| 8-Clinte confirma a seleção.| 9-Mostra uma página com o dia e horário selecionados, um botão para confirmar a coleta do dispositivo e uma para informar caso a coleta não tenha ocorrido.|
+| 1-Cliente acessa a aba Pedidos. | 2-Sistema mostra informações do orçamento solicitado, valor cotado e prazo estipulado pelo funcionário;<br> 3- Sistema habilita o botão para Solicitar o conserto.|
+| 4-Cliente concorda com o orçamento e clica em Solicitar Conserto.| 5- Sistema leva para a página onde o cliente pode selecionar o melhor dia e horário para que o dispositivo seja coletado pela equipe de transporte.|
+| 6-Cliente seleciona um dia da semana e um horário. | 8-Sistema habilita o botão para confirmar a seleção de data e horário.|
+| 8-Clinte confirma a seleção.| 9-Sistema muda para uma tela onde o cliente pode confirmar se o equipamento foi coletado ou informar caso a coleta não tenha ocorrido. |
 | 10-Cliente confirma que a coleta ocorreu.| 11-Sistema informa o funcionário que o pedido esta em transporte e habilita para que ele informe que o dispositivo chegou.|
-| 12-Funcionário entra no pedido do cliente na aba Pedidos<Geral e clica em confirmar recebimento.| 13- Sistema envia o pedido para a aba de pedidos em andamento;<br> 14-Sistema informa o status do pedido para o cliente.|   
+| 12-Funcionário entra no pedido do cliente na aba Pedidos -> Geral e clica em confirmar recebimento.| 13- Sistema envia o pedido para a aba de pedidos em andamento;<br> 14-Sistema altera o status do pedido para o cliente, informando que o equipamento está com a equipe de manutenção e o atendimento começou.|   
 
 ## Fluxo alternativo 1
 
