@@ -26,4 +26,4 @@
 | Ações do Ator       | Ações do Sistema    |
 | ------------------- | ------------------- |
 | 1-Nesse caso, o funcionário selecionou o pedido errado, então clica em outro pedido. | 2-Sistema atualiza a tela com as informações do chamado selecionado; <br> 3-Sistema mostra automaticamente a aba "Geral" do pedido. |
-| 4-Funcionário segue com a lógica do fluxo principal. | ---- |
+| 4-Funcionário segue com a lógica do fluxo principal. |
