@@ -1,4 +1,4 @@
-## Caso de Uso - Visualizar Pedido
+## Caso de Uso - Visualizar Pedido e Encaminhar Orçamento
 
 |                     |  Solicitar Conserto |
 | ------------------- | ------------------- |
