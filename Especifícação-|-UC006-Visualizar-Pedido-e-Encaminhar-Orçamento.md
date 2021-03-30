@@ -16,11 +16,14 @@
 
 | Ações do Ator       | Ações do Sistema    |
 | ------------------- | ------------------- |
-| 1-Ator acessa a aba Geral dos pedidos. | 2-Sistema mostra na tela todos os pedidos em aberto e aguardando orçamento.
-| 3-Entra na aba Problema para analisar o orçamento.| 4-Mostra o problema e prazo de entrega;<br> 5-Permite que o funcionário adicione o orçamento e habilita o botão para envia-lo ao cliente.|
-| 6-Clica para enviar o orçamento.| 7-Sistema notifica o cliente sobre o orçamento e permite que ele aceite ou recuse.|  
+| 1-Ator acessa a aba Geral dos pedidos. | 2-Sistema mostra na tela todos os pedidos em aberto e aguardando orçamento. |
+| 3-Ator seleciona o pedido que deseja visualizar, clicando nele. | 4-Sistema abre a tela com maiores informações sobre o pedido, indo automaticamente para a aba com informações gerais do pedido. |
+| 5-Ator entra na aba Problema para analisar o orçamento.| 6-Sistema mostra o problema e prazo de entrega;<br> 5-Sistema permite que o funcionário adicione o orçamento e habilita o botão para envia-lo ao cliente.|
+| 7-Ator clica para enviar o orçamento.| 8-Sistema notifica o cliente sobre o orçamento e permite que ele aceite ou recuse.|  
 
 ## Fluxo alternativo
 
 | Ações do Ator       | Ações do Sistema    |
 | ------------------- | ------------------- |
+| 1-Nesse caso, o funcionário selecionou o pedido errado, então clica em outro pedido. | 2-Sistema atualiza a tela com as informações do chamado selecionado; <br> 3-Sistema mostra automaticamente a aba "Geral" do pedido. |
+| 4-Funcionário segue com a lógica do fluxo principal. | ---- |
