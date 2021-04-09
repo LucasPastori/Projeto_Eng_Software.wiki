@@ -25,11 +25,11 @@
 
 | Ações do Ator       | Ações do Sistema  |
 | ------------------- | ----------------- |
-| 9 - Cliente solicita alteração foto do dispositivo. | 10 - Sistema permite o UPLOAD de imagens;<br> 11 - Sistema atualiza a imagem. |
+| 1 - Cliente solicita alteração foto do dispositivo. | 2 - Sistema permite o UPLOAD de imagens;<br> 3 - Sistema atualiza a imagem. |
                                                                
 
 ## Fluxo alternativo
 
 | Ações do Ator       | Ações do Sistema  |
 | ------------------- | ----------------- |
-| 12 - Cliente não confirma a solicitação. | 13 - Sistema apaga as informações do pedido. |
+| 1 - Cliente não confirma a solicitação. | 2 - Sistema apaga as informações do pedido. |
