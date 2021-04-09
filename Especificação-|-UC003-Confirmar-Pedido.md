@@ -16,22 +16,23 @@
 
 | Ações do Ator       | Ações do Sistema    |
 | ------------------- | ------------------- |
-| 1-Cliente acessa a aba Pedidos. | 2-Sistema mostra informações do orçamento solicitado, valor cotado e prazo estipulado pelo funcionário;<br> 3- Sistema habilita o botão para Solicitar o conserto.|
-| 4-Cliente concorda com o orçamento e clica em Solicitar Conserto.| 5- Sistema leva para a página onde o cliente pode selecionar o melhor dia e horário para que o dispositivo seja coletado pela equipe de transporte.|
-| 6-Cliente seleciona um dia da semana e um horário. | 7-Sistema habilita o botão para confirmar a seleção de data e horário.|
-| 8-Clinte confirma a seleção.| 9-Sistema muda para uma tela onde o cliente pode confirmar se o equipamento foi coletado ou informar caso a coleta não tenha ocorrido. |
-| 10-Cliente confirma que a coleta ocorreu.| 11-Sistema informa o funcionário que o pedido esta em transporte e habilita para que ele informe que o dispositivo chegou.|
-| 12-Funcionário entra no pedido do cliente na aba Pedidos -> Geral e clica em confirmar recebimento.| 13- Sistema envia o pedido para a aba de pedidos em andamento;<br> 14-Sistema altera o status do pedido para o cliente, informando que o equipamento está com a equipe de manutenção e o atendimento começou.|   
+| 1-Cliente solicita lista de pedidos. | 2-Sistema mostra lista de pedido. |
+| 3-Cliente seleciona pedido. | 4-Sistema mostra informações do pedido, com orçamento.|
+| 4-Cliente implora pelo conserto.| 5-Sistema mostra as opções de dia e horário da coleta. |
+| 6-Cliente seleciona um dia da semana e um horário. | 7-Sistema valida os dados;<br> 8-Sistema solicita confirmação. |
+| 9-Clinte confirma a seleção do dia e horário. | 10-Sistema solicita confirmação da coleta |
+| 11-Cliente confirma que a coleta ocorreu. | 12-Sistema notifica Funcionário sobre o transporte do equipamento;<br> 13-Sistema solicita ao Funcionário confirmação da coleta do equipamento|
+| 14-Funcionário confirma coleta do dispositivo. | 15-Sistema notifica cliente que o dispositivo está com o Funcionário.|
+| 16-Funcionário inicia o conserto. | 17-Sistema notifica o cliente que o conserto foi iniciado. |
 
 ## Fluxo alternativo 1
 
 | Ações do Ator       | Ações do Sistema    |
 | ------------------- | ------------------- |
-| 1-Cliente não aceita o orçamento dentro de um período de 7 dias.| 2- Sistema cancela o pedido, deletando o dispositivo da aba Pedidos na tela do cliente;<br> 3- Sistema deleta a solicitação dos pedidos na tela do funcionário;<br> 4-Sistema informa o cliente que seu pedido foi cancelado devido a falta de retorno do cliente.|
+| 1-Cliente não aceita o orçamento dentro de um período de 7 dias.| 2-Sistema cancela o pedido;<br> 3-Sistema deleta solicitação enviada ao funcionário;<br> 4-Sistema notifica Funcionário que o pedido foi cancelado;<br> 5-Sistema notifica o cliente que seu pedido foi cancelado.|
 
 ## Fluxo alternativo 2
 
 | Ações do Ator       | Ações do Sistema    |
 | ------------------- | ------------------- |
-| 1-Cliente informa na aba pedidos que o pedido não foi retirado na data marcada.| 2- Sistema retorna para a página de seleção de datas|
-| 3-Cliente informa novo dia e horário e confirma a seleção.| 4- Sistema mostra página informando dia e horário da nova retirada e retorna ao Fluxo Principal no item 10|
+| 1-Cliente informa que o dispositivo não foi retirado.| 2-Sistema solicita seleção de datas retornando para etapa 5 do fluxo principal.|
