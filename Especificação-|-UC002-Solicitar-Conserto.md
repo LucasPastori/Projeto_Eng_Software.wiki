@@ -17,9 +17,12 @@
 | Ações do Ator       | Ações do Sistema    |
 | ------------------- | ------------------- |
 | 1 - Cliente solicita a lista de DISPOSITIVOS cadastrados. | 2 - Sistema mostra a lista de dispositivos cadastrados. |
-| 3 - Cliente seleciona o dispositivo desejado e solicita orçamento. | 4 - Sistema solicita para o cliente uma descrição do problema e o prazo desejado. |
-| 5 - Cliente descreve o problema e, caso desejar, informa o prazo. | 6 - Sistema valida os dados. |
-| 7 - Cliente confirma a solicitação. |  8 - Sistema gera o pedido, notifica o cliente e encaminha para a equipe de manutenção. |
+| 3 - Cliente seleciona o dispositivo desejado. | 4 - Sistema solicita para o cliente uma descrição do problema e o prazo desejado. |
+| 5 - Cliente descreve o problema e, caso desejar, informa o prazo. | 6 - Sistema valida os dados;<br>
+                                                                      7 - Sistema solicitação confirmação. |
+| 8 - Cliente confirma a solicitação. |  9 - Sistema gera o pedido;<br>
+                                         10 - Sistema encaminha o pedido de orçamento para a equipe de manutenção;<br>
+                                         11 - Sistema notifica o cliente que o pedido de orçamento foi registrado. |
 
 ## Fluxo alternativo
 
