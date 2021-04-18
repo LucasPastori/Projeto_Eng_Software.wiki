@@ -18,7 +18,7 @@
 | ------------------- | ------------------- |
 | 1-Funcionário solicita a lista dos pedidos. | 2-Sistema mostra a lista com todos os pedidos em aberto e aguardando orçamento. |
 | 3-Funcionário seleciona o pedido que deseja visualizar. | 4-Sistema mostra os detalhes do pedido. |
-| 5-Funcionário solicita informações sobre o problema informado. | 6-Sistema mostra o problema e prazo de entrega. |
+| 5-Funcionário solicita informações sobre o prazo informado. | 6-Sistema mostra o prazo de entrega. |
 | 7-Funcionário envia o orçamento com valores e datas. | 8-Sistema notifica o cliente. |
 
 ## Fluxo alternativo
