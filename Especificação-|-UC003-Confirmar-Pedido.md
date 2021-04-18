@@ -23,7 +23,6 @@
 | 9-Clinte confirma a seleção do dia e horário. | 10-Sistema solicita confirmação da coleta |
 | 11-Cliente confirma que a coleta ocorreu. | 12-Sistema notifica Funcionário sobre o transporte do equipamento;<br> 13-Sistema solicita ao Funcionário confirmação da coleta do equipamento|
 | 14-Funcionário confirma coleta do dispositivo. | 15-Sistema notifica cliente que o dispositivo está com o Funcionário.|
-| 16-Funcionário inicia o conserto. | 17-Sistema notifica o cliente que o conserto foi iniciado. |
 
 ## Fluxo alternativo 1
 
