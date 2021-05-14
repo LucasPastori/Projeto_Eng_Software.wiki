@@ -19,18 +19,18 @@
 | 1 - Cliente solicita a lista de DISPOSITIVOS cadastrados. | 2 - Sistema mostra a lista de dispositivos cadastrados. |
 | 3 - Cliente seleciona o dispositivo desejado. | 4 - Sistema mostra o dispositivo desejado |
 | 5 - Cliente solicita orçamento | 6 - Sistema solicita para o cliente uma descrição do problema e o prazo desejado. |
-| 7 - Cliente descreve o problema e, caso desejar, informa o prazo. | 8 - Sistema valida os dados;<br> 9 - Sistema gera o pedido;<br> 10 - Sistema encaminha o pedido de orçamento para a equipe de manutenção;<br> 11 - Sistema notifica o cliente que o pedido de orçamento foi registrado. |
+| 7 - Cliente descreve o problema e, caso desejar, informa o prazo;<br> 8 - Confirma solicitação. | 9 -  Sistema valida os dados;<br> 10 - Sistema gera o pedido;<br> 11 - Sistema encaminha o pedido de orçamento para a equipe de manutenção;<br> 12 - Sistema notifica o cliente que o pedido de orçamento foi registrado. |
  
 
 ## Fluxo alternativo
 
 | Ações do Ator       | Ações do Sistema  |
 | ------------------- | ----------------- |
-| 1 - Cliente solicita alteração foto do dispositivo. | 2 - Sistema permite o UPLOAD de imagens;<br> 3 - Sistema atualiza a imagem. |
+| 3A - Cliente solicita alteração foto do dispositivo. | 3B - Sistema permite o UPLOAD de imagens;<br> 3C - Sistema atualiza a imagem;<br> 3D - Retorna ao fluxo principal no item 4. |
                                                                
 
 ## Fluxo alternativo
 
 | Ações do Ator       | Ações do Sistema  |
 | ------------------- | ----------------- |
-| 1 - Cliente não confirma a solicitação. | 2 - Sistema apaga as informações do pedido. |
+| 8 - Cliente não confirma a solicitação. | 8A - Sistema apaga as informações do pedido;<br> 8B - Encerra o caso de uso.|
