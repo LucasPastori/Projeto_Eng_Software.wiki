@@ -28,8 +28,7 @@
 
 | Ações do Ator       | Ações do Sistema    |
 | ------------------- | ------------------- |
-| 4-Cliente não aceita o orçamento dentro de um período de 7 dias.| 5-Sistema cancela o pedido;<br> 3-Sistema deleta solicitação enviada ao funcionário;<br> 6-Sistema notifica Funcionário que o pedido foi cancelado;<br> 7-Sistema notifica o cliente que seu pedido foi cancelado;
-<br> 8 - Encerra caso de uso.|
+| 4-Cliente não aceita o orçamento dentro de um período de 7 dias.| 5-Sistema cancela o pedido;<br> 3-Sistema deleta solicitação enviada ao funcionário;<br> 6-Sistema notifica Funcionário que o pedido foi cancelado;<br> 7-Sistema notifica o cliente que seu pedido foi cancelado;<br> 8 - Encerra caso de uso.|
 
 ## Fluxo alternativo 2
 
