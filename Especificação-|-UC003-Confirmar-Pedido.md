@@ -18,7 +18,7 @@
 | ------------------- | ------------------- |
 | 1-Cliente solicita lista de pedidos. | 2-Sistema mostra lista de pedido. |
 | 3-Cliente seleciona pedido. | 4-Sistema mostra informações do pedido, com orçamento.|
-| 4-Cliente implora pelo conserto.| 5-Sistema mostra as opções de dia e horário da coleta. |
+| 4-Cliente solicita conserto.| 5-Sistema mostra as opções de dia e horário da coleta. |
 | 6-Cliente seleciona um dia da semana e um horário. | 7-Sistema valida os dados;<br> 8-Sistema solicita confirmação. |
 | 9-Clinte confirma a seleção do dia e horário. | 10-Sistema solicita confirmação da coleta |
 | 11-Cliente confirma que a coleta ocorreu. | 12-Sistema notifica Funcionário sobre o transporte do equipamento;<br> 13-Sistema solicita ao Funcionário confirmação da coleta do equipamento|
@@ -28,10 +28,11 @@
 
 | Ações do Ator       | Ações do Sistema    |
 | ------------------- | ------------------- |
-| 1-Cliente não aceita o orçamento dentro de um período de 7 dias.| 2-Sistema cancela o pedido;<br> 3-Sistema deleta solicitação enviada ao funcionário;<br> 4-Sistema notifica Funcionário que o pedido foi cancelado;<br> 5-Sistema notifica o cliente que seu pedido foi cancelado.|
+| 4-Cliente não aceita o orçamento dentro de um período de 7 dias.| 5-Sistema cancela o pedido;<br> 3-Sistema deleta solicitação enviada ao funcionário;<br> 6-Sistema notifica Funcionário que o pedido foi cancelado;<br> 7-Sistema notifica o cliente que seu pedido foi cancelado;
+<br> 8 - Encerra caso de uso.|
 
 ## Fluxo alternativo 2
 
 | Ações do Ator       | Ações do Sistema    |
 | ------------------- | ------------------- |
-| 1-Cliente informa que o dispositivo não foi retirado.| 2-Sistema solicita seleção de datas retornando para etapa 5 do fluxo principal.|
+| 11-Cliente informa que o dispositivo não foi retirado.| 11A-Sistema solicita seleção de datas retornando para etapa 5 do fluxo principal.|
