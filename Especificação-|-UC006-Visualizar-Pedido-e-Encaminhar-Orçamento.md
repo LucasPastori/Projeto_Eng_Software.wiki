@@ -18,11 +18,4 @@
 | ------------------- | ------------------- |
 | 1-Funcionário solicita a lista dos pedidos. | 2-Sistema mostra a lista com todos os pedidos em aberto e aguardando orçamento. |
 | 3-Funcionário seleciona o pedido que deseja visualizar. | 4-Sistema mostra os detalhes do pedido. |
-| 5-Funcionário solicita informações sobre o prazo informado. | 6-Sistema mostra o prazo de entrega. |
-| 7-Funcionário envia o orçamento com valores e datas. | 8-Sistema notifica o cliente. |
-
-## Fluxo alternativo
-
-| Ações do Ator       | Ações do Sistema    |
-| ------------------- | ------------------- |
-| 1-Nesse caso, o funcionário selecionou o pedido errado, então seleciona o pedido correto. | 2-Sistema mostra as informações do pedido selecionado, retornando ao Fluxo Principal no item 4.  |
+| 5-Funcionário envia o orçamento com valores e, caso desejar, um novo prazo. | 6-Sistema notifica o cliente. |
