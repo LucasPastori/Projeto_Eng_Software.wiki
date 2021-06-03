@@ -34,3 +34,9 @@
 | Ações do Ator       | Ações do Sistema  |
 | ------------------- | ----------------- |
 | 8 - Cliente não confirma a solicitação. | 8A - Sistema apaga as informações do pedido;<br> 8B - Encerra o caso de uso.|
+
+## Diagrama Sequencial
+
+<img src = "https://github.com/LucasPastori/Projeto_Eng_Software/blob/main/wiki_images/1.%20Diagrama%20Sequencial%20UC02%20FINAL.jpg"></img>
+
+
