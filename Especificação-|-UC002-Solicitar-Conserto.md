@@ -39,4 +39,7 @@
 
 <img src = "https://github.com/LucasPastori/Projeto_Eng_Software/blob/main/wiki_images/1.%20Diagrama%20Sequencial%20UC02%20FINAL.jpg"></img>
 
+## Diagrama de Componentes
+
+<img src = "https://github.com/LucasPastori/Projeto_Eng_Software/blob/main/wiki_images/1.%20Diagrama%20de%20Componentes%20UC2.jpg"></img>
 
