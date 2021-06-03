@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/LucasPastori/Projeto_Eng_Software/main/wiki_images/Diagrama%20de%20atividades.jpg"></img>
+<img src="https://github.com/LucasPastori/Projeto_Eng_Software/blob/main/wiki_images/1.%20Diagrama%20de%20Atividades%20FINAL.jpg"></img>
 
 
 
