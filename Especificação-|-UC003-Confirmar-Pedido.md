@@ -35,3 +35,7 @@
 | Ações do Ator       | Ações do Sistema    |
 | ------------------- | ------------------- |
 | 11-Cliente informa que o dispositivo não foi retirado.| 11A-Sistema solicita seleção de datas retornando para etapa 5 do fluxo principal.|
+
+## Diagrama Sequencial
+
+<img src = "https://github.com/LucasPastori/Projeto_Eng_Software/blob/main/wiki_images/1.%20Diagrama%20Sequencial%20UC03%20FINAL.jpg"></img>
