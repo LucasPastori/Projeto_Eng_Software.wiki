@@ -30,7 +30,7 @@
 <li><a href="https://www.linkedin.com/in/thiago-borges-coronado-aaa1b6162/" target="_blank">LinkedIn</a></li>
 <li><a href="https://www.instagram.com/thiago_coronado/" target="_blank">Instagram</a></li>
 <li><a href="mailto:thiago.coronado.1@hotmail.com">Email</a></li>
-<li><a href="tel: +5511998866187">Telefone</a></li>
+<li>Telefone: +5511998866187</li>
 </ul></p>
 
 
