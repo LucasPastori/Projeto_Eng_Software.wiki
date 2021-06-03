@@ -11,7 +11,7 @@
 ## Especificações
 * <a href = "https://github.com/LucasPastori/Projeto_Eng_Software/wiki/Especifica%C3%A7%C3%A3o-%7C-UC002-Solicitar-Conserto">Especificação | UC002 Solicitar Conserto</a>
 * <a href = "https://github.com/LucasPastori/Projeto_Eng_Software/wiki/Especifica%C3%A7%C3%A3o-%7C-UC003-Confirmar-Pedido">Especificação | UC003 Confirmar Pedido</a>
-* <a href = "https://github.com/LucasPastori/Projeto_Eng_Software/wiki/Especifica%C3%A7%C3%A3o-%7C-UC006-Visualizar-Pedido-e-Encaminhar-Or%C3%A7amento">Especificação | UC006 Visualizar Pedidos e Encaminhar Orçamento</a>
+* <a href = "https://github.com/LucasPastori/Projeto_Eng_Software/wiki/Especifica%C3%A7%C3%A3o-%7C-UC006-Encaminhar-Or%C3%A7amento">Especificação | UC006 Encaminhar Orçamento</a>
 
 ## Diagramas de Classes
 * <a href ="">UC002</a>
