@@ -8,6 +8,7 @@
 * <a href = "https://github.com/LucasPastori/Projeto_Eng_Software/wiki/Diagrama-de-Atividades">Diagrama de Atividades</a>
 * <a href = "https://github.com/LucasPastori/Projeto_Eng_Software/wiki/Diagrama-de-casos-de-uso">Diagrama de Casos de Uso</a>
 * <a href = "https://github.com/LucasPastori/Projeto_Eng_Software/wiki/Diagrama-de-Classes-de-Dominio">Diagrama de Classes de Domínio</a>
+
 ## Especificações
 * <a href = "https://github.com/LucasPastori/Projeto_Eng_Software/wiki/Especifica%C3%A7%C3%A3o-%7C-UC002-Solicitar-Conserto">Especificação | UC002 Solicitar Conserto</a>
 * <a href = "https://github.com/LucasPastori/Projeto_Eng_Software/wiki/Especifica%C3%A7%C3%A3o-%7C-UC003-Confirmar-Pedido">Especificação | UC003 Confirmar Pedido</a>
@@ -21,7 +22,7 @@
 
 * <a href ="https://github.com/LucasPastori/Projeto_Eng_Software/wiki/Digramas-de-Colabora%C3%A7%C3%A3o-UC2-Solicitar-Conserto">UC002 Solicitar Conserto</a>
 * <a href ="https://github.com/LucasPastori/Projeto_Eng_Software/wiki/Digramas-de-Colabora%C3%A7%C3%A3o-UC3-Confirmar-Pedido">UC003 Confirmar Pedido</a>
-* <a href ="">UC006 Encaminhar Orçamento</a>
+* <a href ="https://github.com/LucasPastori/Projeto_Eng_Software/wiki/Digramas-de-Colabora%C3%A7%C3%A3o-UC6-Encaminhar-Or%C3%A7amento">UC006 Encaminhar Orçamento</a>
 
 
 
