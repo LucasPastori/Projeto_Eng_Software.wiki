@@ -8,7 +8,7 @@
 <li>Criar um protótipo da página WEB utilizando a plataforma Figma.
 </ul></p>
 <h2>Segunda Etapa</h2>
-<h1>Construção dos primeiros diagramas</h1> 
+<h3>Construção dos primeiros diagramas</h3> 
 <p><ul>
 <li>Construir o diagrama de atividades, que descreve todas as principais etapas do negócio.
 <li>Construir o diagrama de Casos de Uso, que diz quais são os casos de uso envolvidos e quem os utiliza.
