@@ -21,7 +21,7 @@
 <li> html básico</li>
 </ul></p>
 <h2>Experiências</h2>
-<p>Trabalhei por 2 anos no comércio da minha família (posto de combustíveis) entre 2017 a 2019, quando entrei para a equipe de robótica da minha faculdade em 2019 onde fiquei por um ano na parte de eletrônica. Em julho de 2020 comecei um estágio na Siemens Healthineers, no setor de Customer Service dando suporte direto ao cliente com problemas de rede, aplicando conhecimentos de protocolo TCP/IP e outros métodos de protocolos utilizados no meio médico médico, mais conhecido por protocolo DICOM.</p>
+<p>Trabalhei por 2 anos no comércio da minha família (posto de combustíveis) entre 2017 a 2019, quando entrei para a equipe de robótica da minha faculdade em 2019 onde fiquei por um ano na parte de eletrônica. Em julho de 2020 comecei um estágio na Siemens Healthineers, no setor de Customer Service dando suporte direto ao cliente com problemas de rede, aplicando conhecimentos de protocolo TCP/IP e outros métodos de protocolos utilizados no meio médico, mais conhecido por protocolo DICOM.</p>
 
 <h2>Meus contatos</h2>
 <p><ul>
