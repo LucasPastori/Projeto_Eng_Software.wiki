@@ -15,5 +15,5 @@
 
 ## Diagramas de Classes
 * <a href ="https://github.com/LucasPastori/Projeto_Eng_Software/wiki/ControladorCliente">ControladorCliente</a>
-* <a href ="">ControladorPedido</a>
+* <a href ="https://github.com/LucasPastori/Projeto_Eng_Software/wiki/ControladorPedido">ControladorPedido</a>
 
