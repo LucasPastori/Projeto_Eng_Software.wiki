@@ -17,10 +17,10 @@
 * <a href ="https://github.com/LucasPastori/Projeto_Eng_Software/wiki/ControladorCliente">Componente ControladorCliente</a>
 * <a href ="https://github.com/LucasPastori/Projeto_Eng_Software/wiki/ControladorPedido">Componente ControladorPedido</a>
 
-## Diagramas de Comunicação
+## Diagramas de Colaboração
 
-* <a href ="">UC002 Solicitar Conserto</a>
-* <a href ="">UC003 Confirmar Pedido</a>
+* <a href ="https://github.com/LucasPastori/Projeto_Eng_Software/wiki/Digramas-de-Colabora%C3%A7%C3%A3o-UC2-Solicitar-Conserto">UC002 Solicitar Conserto</a>
+* <a href ="https://github.com/LucasPastori/Projeto_Eng_Software/wiki/Digramas-de-Colabora%C3%A7%C3%A3o-UC3-Confirmar-Pedido">UC003 Confirmar Pedido</a>
 * <a href ="">UC006 Encaminhar Orçamento</a>
 
 
