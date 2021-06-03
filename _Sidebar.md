@@ -14,7 +14,6 @@
 * <a href = "https://github.com/LucasPastori/Projeto_Eng_Software/wiki/Especifica%C3%A7%C3%A3o-%7C-UC006-Encaminhar-Or%C3%A7amento">Especificação | UC006 Encaminhar Orçamento</a>
 
 ## Diagramas de Classes
-* <a href ="">UC002</a>
-* <a href ="">UC003</a>
-* <a href ="">UC006</a>
+* <a href ="https://github.com/LucasPastori/Projeto_Eng_Software/blob/main/wiki_images/1.%20Diagrama%20de%20Classes%20ControladorCliente.jpg">ControladorCliente</a>
+* <a href ="https://github.com/LucasPastori/Projeto_Eng_Software/blob/main/wiki_images/1.%20Diagrama%20de%20Classes%20ControladorPedido.jpg">ControladorPedido</a>
 
