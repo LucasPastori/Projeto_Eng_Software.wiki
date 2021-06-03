@@ -19,3 +19,7 @@
 | 1-Funcionário solicita a lista dos pedidos. | 2-Sistema mostra a lista com todos os pedidos em aberto e aguardando orçamento. |
 | 3-Funcionário seleciona o pedido que deseja visualizar. | 4-Sistema mostra os detalhes do pedido. |
 | 5-Funcionário envia o orçamento com valores e, caso desejar, um novo prazo. | 6-Sistema notifica o cliente. |
+
+## Diagrama Sequencial
+
+<img src = "https://github.com/LucasPastori/Projeto_Eng_Software/blob/main/wiki_images/1.%20Diagrama%20Sequencial%20UC06%20FINAL.jpg"></img>
