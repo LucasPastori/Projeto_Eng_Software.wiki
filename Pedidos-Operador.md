@@ -1,5 +1,5 @@
 **Geral**
-![](https://github.com/LucasPastori/Projeto_Eng_Software/blob/main/wiki_images/Operador%20-%20Pedidos%20-%20Geral.png)
+![](https://github.com/LucasPastori/Projeto_Eng_Software/blob/main/wiki_images/Operador%20-%20Pedidos%20-%20Geral.jpg)
 **Problema**
 ![](https://github.com/LucasPastori/Projeto_Eng_Software/blob/main/wiki_images/Operador%20-%20Pedidos%20-%20Problema.png)
 **Prazo**
